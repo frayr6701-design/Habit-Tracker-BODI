@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Habit Tracker",
+  "description": "Un rastreador de hábitos semanal profesional y altamente visual, con registro de sueño, gráficos de progreso y sincronización con Google Tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
